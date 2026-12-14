@@ -1,0 +1,182 @@
+body {
+            /* Ніжно-рожевий фон сторінки */
+            background-color: #fff0f6;
+            /* Налаштування шрифту для комфортного читання */
+            font-family: 'Segoe UI', 'Comfortaa', sans-serif;
+            color: #4a4a4a;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            /* Біла картка візитки */
+            background-color: #ffffff;
+            max-width: 650px;
+            width: 100%;
+            padding: 40px;
+            margin: 20px auto;
+            /* Рожева межа (border) */
+            border: 4px solid #ffadd2;
+            /* Заокруглення кутів (border-radius) */
+            border-radius: 40px;
+            /* М'яка тінь для об'єму (shadow) */
+            box-shadow: 0 15px 35px rgba(255, 173, 210, 0.3);
+        }
+
+        h1 {
+            color: #d63384;
+            text-align: center;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            color: #ff85c0;
+            border-bottom: 2px dashed #ffadd2;
+            padding-bottom: 8px;
+            font-size: 22px;
+            margin-top: 30px;
+        }
+
+        /* Стилізація таблиці */
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 20px 0;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid #ffadd2;
+        }
+
+        th {
+            background-color: #ffadd2;
+            color: white;
+            padding: 15px;
+            text-align: left;
+        }
+
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #fff0f6;
+        }
+
+        /* Стиль для списку (ul/li) */
+        ul {
+            list-style-type: '✨ ';
+            line-height: 2;
+            padding-left: 20px;
+        }
+
+        strong {
+            color: #d63384;
+        }
+
+        /* Контейнер для відео */
+     .video-wrapper {
+            margin: 30px auto; 
+            width: 100%; 
+            border-radius: 20px;
+            overflow: hidden;
+            /* Повертаємо рамочку */
+            border: 6px solid #ffadd2; 
+            box-sizing: border-box; /* Щоб рамочка не "вилізала" за межі */
+            display: flex;
+            justify-content: center;
+            background-color: #ffadd2; /* Фон під колір рамочки, щоб не було білих щілин */
+        }
+
+        iframe {
+            display: block;
+            border: none;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 16px;
+        }
+ /* Навігація */
+        nav {
+            background: #ffadd2;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+ img {
+            margin: 20px auto;
+            background: white;
+            padding: 10px;
+            border-radius: 40px;
+            border: 4px solid #ffadd2;
+            box-shadow: 0 10px 10px 
+        }
+img:hover {
+  transform: scale(1.05); /* Ефект збільшення */
+}
+
+/* Вебформа через таблицю (Практикум №3) */
+        .contact-table {
+            width: 100%;
+            border: none;
+            border-collapse: collapse;
+        }
+
+        .contact-table td {
+            padding: 12px 10px;
+            vertical-align: middle;
+        }
+
+        .label-cell {
+            width: 40%;
+            font-weight: bold;
+            color: #d63384;
+            text-align: right;
+        }
+
+        input[type="text"], select {
+            width: 60%;
+            padding: 10px;
+            border: 2px solid #ffadd2;
+            border-radius: 12px;
+            font-family: inherit;
+        }
+
+        input[type="color"] {
+            width: 60px;
+            height: 40px;
+            border: 2px solid #ffadd2;
+            border-radius: 8px;
+            cursor: pointer;
+            background: none;
+        }
+
+        button {
+            background-color: #d63384;
+            color: white;
+            padding: 15px 35px;
+            border: none;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(214, 51, 132, 0.3);
+        }
+
+        button:hover {
+            background-color: #ff85c0;
+            transform: translateY(-2px);
+        }
